@@ -1,0 +1,18 @@
+services:
+  warp-pool:
+    image: ghcr.io/2061969365/warp-pool-docker:latest
+    build: .
+    container_name: warp-pool
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      NODE_TOKEN: "${NODE_TOKEN:?set NODE_TOKEN in .env}"
+      WARP_POOL_SIZE: "4"
+      LOG_DIR: /data/.zen
+    volumes:
+      - warp-pool-data:/data
+    restart: unless-stopped
+
+volumes:
+  warp-pool-data:
