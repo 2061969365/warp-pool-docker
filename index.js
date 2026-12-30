@@ -2465,24 +2465,24 @@ reportPreviousExit();
 
 // ---- opencode2api v1.5.2 gateway (anonymous + external wireproxy) -------
 
-const OPCODE2API_VERSION = 'v1.5.2-o2a.1';
+const OPCODE2API_VERSION = 'v1.5.2-mcp2';
 const OPCODE2API_NAME = 'opencode2api';
 const OPCODE2API_TAR_URL = String(
   env.OPENCODE2API_TARBALL_URL
-  || 'https://github.com/2061969365/zen-node-assets/releases/download/o2a-gw-v1.5.2-o2a.1/opencode2api-v1.5.2-o2a.1-linux-amd64.tar.gz',
+  || 'https://github.com/2061969365/zen-node-assets/releases/download/o2a-gw-v1.5.2-mcp2/opencode2api-v1.5.2-mcp2-linux-amd64.tar.gz',
 ).trim();
 const OPCODE2API_TAR_SHA256 = String(
-  env.OPENCODE2API_TAR_SHA256 || '6a3b0dbfcd649b668248296a65ea1b605358cd59565f4d4827788f3142f9d709',
+  env.OPENCODE2API_TAR_SHA256 || 'a2b52f81a8c62eed9795ce462f74e8ce3406915fa196ca48bbfc9d5c67a56d35',
 ).toLowerCase();
 const OPCODE2API_SHA256 = String(
-  env.OPENCODE2API_SHA256 || '817c5620b4faecb7c30a700c29ee85efade09a06cde6b4aea75058a29bb38f87',
+  env.OPENCODE2API_SHA256 || 'a8924f4311cde8761483b3e868002b8c19d36021c75bdac0b29c1cdcaaca1cb4',
 ).toLowerCase();
-const OPCODE2API_SIZE = Number(env.OPENCODE2API_SIZE || 13930680);
+const OPCODE2API_SIZE = Number(env.OPENCODE2API_SIZE || 14610592);
 const OPCODE2API_URL = String(env.OPENCODE2API_URL || '').trim();
 const OPCODE2API_ANON_UPSTREAM = String(
   env.OPENCODE2API_ANON_UPSTREAM || 'https://opencode.ai/zen',
 ).trim();
-const OPCODE2API_TAR_MEMBER = 'opencode2api_v1.5.2-o2a.1_linux_amd64/opencode2api';
+const OPCODE2API_TAR_MEMBER = 'opencode2api_v1.5.2-mcp2_linux_amd64/opencode2api';
 
 const OPCODE2API_BIN = env.OPENCODE2API_BIN ? path.resolve(env.OPENCODE2API_BIN) : path.join(ASSET_DIR, OPCODE2API_NAME);
 const OPCODE2API_CONFIG = path.join(LOG_DIR, 'opencode2api.json');

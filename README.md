@@ -5,7 +5,7 @@ zen-node `warp-pool` 单文件部署的 Docker 镜像：`opencode2api` 匿名网
 - 镜像：`ghcr.io/2061969365/warp-pool-docker:latest`
 - 架构：`linux/amd64`
 - 基线：`node:22-bookworm-slim`
-- 内置：`wireproxy`、`wgcf`（zen-node-assets `v2026.12.02`）、`opencode2api v1.5.2-o2a.1`，均按固定 sha256 校验
+- 内置：`wireproxy`、`wgcf`（zen-node-assets `v2026.12.02`）、`opencode2api v1.5.2-mcp2`，均按固定 sha256 校验
 
 ## 快速开始
 
